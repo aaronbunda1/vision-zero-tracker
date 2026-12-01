@@ -107,7 +107,7 @@
 ,{"month":"2024-11-01T00:00:00.000","killed":"23","injured":"4343","ped_killed":"13","ped_injured":"988","cyc_killed":"0","cyc_injured":"394","mot_killed":"8","mot_injured":"2820"}
 ,{"month":"2024-12-01T00:00:00.000","killed":"17","injured":"4389","ped_killed":"12","ped_injured":"1063","cyc_killed":"1","cyc_injured":"328","mot_killed":"4","mot_injured":"2888"}
 ,{"month":"2025-01-01T00:00:00.000","killed":"16","injured":"3556","ped_killed":"11","ped_injured":"817","cyc_killed":"1","cyc_injured":"205","mot_killed":"4","mot_injured":"2459"}
-,{"month":"2025-02-01T00:00:00.000","killed":"17","injured":"3088","ped_killed":"5","ped_injured":"719","cyc_killed":"2","cyc_injured":"203","mot_killed":"10","mot_injured":"2095"}
+,{"month":"2025-02-01T00:00:00.000","killed":"17","injured":"3087","ped_killed":"5","ped_injured":"719","cyc_killed":"2","cyc_injured":"203","mot_killed":"10","mot_injured":"2094"}
 ,{"month":"2025-03-01T00:00:00.000","killed":"15","injured":"4010","ped_killed":"13","ped_injured":"741","cyc_killed":"0","cyc_injured":"366","mot_killed":"1","mot_injured":"2808"}
 ,{"month":"2025-04-01T00:00:00.000","killed":"18","injured":"3934","ped_killed":"9","ped_injured":"724","cyc_killed":"2","cyc_injured":"370","mot_killed":"7","mot_injured":"2697"}
 ,{"month":"2025-05-01T00:00:00.000","killed":"13","injured":"4370","ped_killed":"8","ped_injured":"754","cyc_killed":"0","cyc_injured":"437","mot_killed":"3","mot_injured":"2934"}
@@ -119,7 +119,7 @@
 ,{"month":"2025-11-01T00:00:00.000","killed":"7","injured":"4073","ped_killed":"6","ped_injured":"874","cyc_killed":"0","cyc_injured":"350","mot_killed":"0","mot_injured":"2553"}
 ,{"month":"2025-12-01T00:00:00.000","killed":"19","injured":"4045","ped_killed":"13","ped_injured":"971","cyc_killed":"2","cyc_injured":"224","mot_killed":"2","mot_injured":"2634"}
 ,{"month":"2026-01-01T00:00:00.000","killed":"17","injured":"3570","ped_killed":"7","ped_injured":"817","cyc_killed":"1","cyc_injured":"156","mot_killed":"5","mot_injured":"2399"}
-,{"month":"2026-02-01T00:00:00.000","killed":"10","injured":"3064","ped_killed":"6","ped_injured":"681","cyc_killed":"0","cyc_injured":"130","mot_killed":"3","mot_injured":"2129"}
+,{"month":"2026-02-01T00:00:00.000","killed":"10","injured":"3065","ped_killed":"6","ped_injured":"681","cyc_killed":"0","cyc_injured":"130","mot_killed":"3","mot_injured":"2130"}
 ,{"month":"2026-03-01T00:00:00.000","killed":"18","injured":"3834","ped_killed":"10","ped_injured":"770","cyc_killed":"0","cyc_injured":"270","mot_killed":"5","mot_injured":"2551"}
 ,{"month":"2026-04-01T00:00:00.000","killed":"17","injured":"3965","ped_killed":"9","ped_injured":"648","cyc_killed":"0","cyc_injured":"356","mot_killed":"6","mot_injured":"2662"}
 ,{"month":"2026-05-01T00:00:00.000","killed":"29","injured":"4708","ped_killed":"13","ped_injured":"711","cyc_killed":"2","cyc_injured":"476","mot_killed":"6","mot_injured":"3162"}
@@ -127,5 +127,5 @@
 ,{"month":"2026-07-01T00:00:00.000","killed":"19","injured":"4491","ped_killed":"8","ped_injured":"642","cyc_killed":"0","cyc_injured":"529","mot_killed":"6","mot_injured":"2901"}
 ,{"month":"2026-08-01T00:00:00.000","killed":"18","injured":"4438","ped_killed":"8","ped_injured":"644","cyc_killed":"0","cyc_injured":"540","mot_killed":"6","mot_injured":"2851"}
 ,{"month":"2026-09-01T00:00:00.000","killed":"19","injured":"4391","ped_killed":"6","ped_injured":"754","cyc_killed":"0","cyc_injured":"533","mot_killed":"10","mot_injured":"2716"}
-,{"month":"2026-10-01T00:00:00.000","killed":"25","injured":"4874","ped_killed":"9","ped_injured":"964","cyc_killed":"2","cyc_injured":"529","mot_killed":"11","mot_injured":"2980"}
-,{"month":"2026-11-01T00:00:00.000","killed":"8","injured":"2920","ped_killed":"5","ped_injured":"639","cyc_killed":"0","cyc_injured":"284","mot_killed":"3","mot_injured":"1742"}]
+,{"month":"2026-10-01T00:00:00.000","killed":"26","injured":"4877","ped_killed":"10","ped_injured":"963","cyc_killed":"2","cyc_injured":"529","mot_killed":"11","mot_injured":"2983"}
+,{"month":"2026-11-01T00:00:00.000","killed":"11","injured":"3870","ped_killed":"7","ped_injured":"843","cyc_killed":"1","cyc_injured":"374","mot_killed":"3","mot_injured":"2333"}]
